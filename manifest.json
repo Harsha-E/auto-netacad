@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "Auto MCQ Solver",
+  "version": "1.0",
+  "description": "Automatically selects MCQ options, clicks submit, and confirms submissions.",
+  "permissions": [
+    "activeTab",
+    "scripting"
+  ],
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "run_at": "document_idle",
+      "all_frames": true,
+      "match_about_blank": true
+    }
+  ]
+}
